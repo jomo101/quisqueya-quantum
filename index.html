@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>QLQ</title>
+<meta name="claude:search" content="Bilingual English and Spanish landing page for QLQ, the Quisqueya Lab for Quantum, a proposed Caribbean community for scientific and quantum computing. Visitors read the mission, planned programs, ways to partner and the launch steps. Illustrated with a sun drawn as a qubit sphere over a sea drawn as a lattice. Also a partner one-pager or nonprofit website draft.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="QLQ, the Quisqueya Lab for Quantum: a bilingual community for quantum and scientific computing in the Caribbean and its diaspora.">
+<meta property="og:title" content="QLQ: Quisqueya Lab for Quantum"><meta property="og:description" content="Quantum and scientific computing for the Caribbean."><meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06262f);--ink:light-dark(#08303b,#e9f8fa);--sea:light-dark(#0b6f86,#0a5163);--pale:light-dark(#d5f1f4,#0b3a47);--red:light-dark(#c9302c,#ff8a7a);--line:light-dark(#8fcbd4,#2c6d7c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+body:not(.es) [lang=es],body.es [lang=en]{display:none}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1{font-size:clamp(36px,6vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.1;margin:0 0 12px;text-wrap:balance}h3{font-size:21px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 14px;max-width:62ch}a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:8px max(5vw,16px)}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+nav button{margin-left:auto;font:500 16px Outfit,system-ui,sans-serif;color:var(--ink);background:none;border:1.5px solid var(--ink);border-radius:22px;min-height:44px;padding:0 18px;cursor:pointer}
+.hero{background:var(--sea);color:#fff}.hero svg{display:block;width:100%;height:clamp(250px,40vw,460px)}
+.hero .band{padding-block:clamp(26px,4vw,46px)}.hero .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 48px;align-items:end}
+.hero p{font-size:19px;margin:0 0 18px}.hero .ket{font-size:clamp(64px,11vw,112px);line-height:1;margin:0 0 10px;white-space:nowrap}.ket i{font-style:normal;font-weight:400}.hero .full{font-size:24px;font-weight:700;margin:0 0 4px}.btn{display:inline-block;background:#fff;color:#08303b;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:26px}
+</style>
+<nav>
+<a href="#programs"><span lang="en">Programs</span><span lang="es">Programas</span></a>
+<a href="#partner"><span lang="en">Partner</span><span lang="es">Alianzas</span></a>
+<a href="#founder"><span lang="en">Founder</span><span lang="es">Fundador</span></a>
+<a href="#launch"><span lang="en">Launch</span><span lang="es">Lanzamiento</span></a>
+<button id="lang" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
+</nav>
+<header class="hero">
+<svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A sun drawn as a qubit sphere rising over a sea drawn as a lattice, with palms">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7fd3dd"/><stop offset="1" stop-color="#e2f7f6"/></linearGradient>
+<linearGradient id="sun" x2="1" y2="1"><stop stop-color="#ff8f78"/><stop offset="1" stop-color="#d8362f"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#3fb0c2"/><stop offset="1" stop-color="#0b6f86"/></linearGradient>
+<clipPath id="up"><path d="M0 0H1200V260H0z"/></clipPath></defs>
+<path fill="url(#sky)" d="M0 0H1200V262H0z"/>
+<g fill="#fff" opacity=".7"><path d="M190 96q24-34 62-16 34-24 62 6 34-4 40 20H170q2-10 20-10z"/><path d="M830 70q20-26 50-12 30-18 50 8 26-2 32 16H812q4-12 18-12z"/></g>
+<path fill="#58b3c0" d="M0 262V214q90-44 170-14 70-50 160-8 60 10 120 70zM760 262q70-52 140-40 60-46 130-12 90-26 170 14v38z" opacity=".75"/>
+<g clip-path="url(#up)"><circle cx="600" cy="224" r="142" fill="url(#sun)"/>
+<g fill="none" stroke="#fff" stroke-width="2.5"><circle cx="600" cy="224" r="142"/><ellipse cx="600" cy="224" rx="142" ry="34" opacity=".8"/><ellipse cx="600" cy="224" rx="50" ry="142" opacity=".55"/><path d="M600 224V82" opacity=".8"/><path d="M600 224L676 130" stroke-width="6" stroke-linecap="round"/></g><circle cx="676" cy="130" r="10" fill="#fff"/></g>
+<path fill="url(#sea)" d="M0 260H1200V460H0z"/>
+<path fill="#ff9c88" opacity=".55" d="M470 260H730L700 276H500zM520 288H684L668 304H536zM548 324H656L642 342H560z"/>
+<g stroke="#d9f8fa" fill="none" stroke-width="1.6" opacity=".75"><path d="M0 270H1200M0 284H1200M0 303H1200M0 328H1200M0 361H1200M0 404H1200"/>
+<path d="M600 260V460M570 260L500 460M630 260L700 460M540 260L400 460M660 260L800 460M510 260L300 460M690 260L900 460M480 260L200 460M720 260L1000 460M450 260L100 460M750 260L1100 460M420 260L0 460M780 260L1200 460M390 260L-100 460M810 260L1300 460M345 260L-250 460M855 260L1450 460M285 260L-450 460M915 260L1650 460M210 260L-700 460M990 260L1900 460M110 260L-1040 460M1090 260L2240 460"/></g>
+<path fill="#0a4654" d="M0 460V396q120-34 260 64zM1200 460V380q-150-20-280 80z"/>
+<g fill="#0a4654"><path d="M96 420Q120 280 172 176l12 5Q136 300 118 424z"/><path d="M178 178Q120 120 40 160 110 130 178 178zM178 178Q150 90 70 76 150 60 184 172zM178 178Q190 90 268 66 210 110 186 180zM178 178Q250 120 322 168 250 144 178 184zM178 178Q250 180 276 252 230 200 176 184zM178 178Q110 180 82 246 100 160 178 172z"/>
+<path d="M1100 420Q1090 300 1046 208l11-5Q1108 300 1120 420z"/><path d="M1050 206Q990 150 916 196 990 160 1050 212zM1050 206Q1020 124 946 118 1024 96 1056 202zM1050 206Q1060 120 1132 98 1080 140 1058 208zM1050 206Q1120 150 1186 200 1116 172 1050 212zM1050 206Q1118 210 1142 276 1100 226 1048 212z"/></g>
+</svg>
+<div class="band"><div class="in"><div><h1 class="ket" aria-label="QLQ"><i>|</i>QLQ<i>⟩</i></h1><p class="full">Quisqueya Lab for Quantum</p>
+<p class="tag" lang="en">¿QLQ? Quantum and scientific computing for the Caribbean.</p><p class="tag" lang="es">¿QLQ? Computación cuántica y científica para el Caribe.</p></div>
+<div><p lang="en">A bilingual community opening paths into scientific and quantum computing for students across the Caribbean and its diaspora. Everyone is welcome.</p>
+<p lang="es">Una comunidad bilingüe que abre caminos hacia la computación científica y cuántica para estudiantes de todo el Caribe y su diáspora. Todas las personas son bienvenidas.</p>
+<a class="btn" href="#partner"><span lang="en">Become a founding partner</span><span lang="es">Sé aliado fundador</span></a></div></div></div>
+</header>
+
+<style>.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px 56px}.why p{font-size:19px}</style>
+<section class="band"><div class="in why">
+<h2><span lang="en">Talent is everywhere. Access to research computing is not.</span><span lang="es">El talento está en todas partes. El acceso a la computación de investigación, no.</span></h2>
+<div lang="en"><p>Supercomputers and quantum processors now drive physics, chemistry and medicine. Learning to use them usually depends on knowing someone who already does.</p><p>We want to be that someone: working researchers who teach in English and Spanish, share real problems, and stay in touch after the workshop ends.</p></div>
+<div lang="es"><p>Las supercomputadoras y los procesadores cuánticos impulsan hoy la física, la química y la medicina. Aprender a usarlos suele depender de conocer a alguien que ya lo hace.</p><p>Queremos ser ese contacto: investigadores en activo que enseñan en español e inglés, comparten problemas reales y siguen presentes cuando termina el taller.</p></div>
+</div></section>
+
+<style>.prog{background:var(--pale)}.prog article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 56px;border-top:2px solid var(--line);padding:22px 0}.prog p{margin:0}.prog h3{font-size:25px}</style>
+<section class="band prog" id="programs"><div class="in">
+<h2><span lang="en">Three programs, starting with one</span><span lang="es">Tres programas, empezando por uno</span></h2>
+<p lang="en" style="margin-bottom:26px">These are plans. The workshop runs first, and what we learn from it shapes the other two.</p><p lang="es" style="margin-bottom:26px">Estos son planes. El taller va primero, y lo que aprendamos dará forma a los otros dos.</p>
+<article><h3><span lang="en">Quantum and scientific computing workshop</span><span lang="es">Taller de computación cuántica y científica</span></h3><p lang="en">A free, online, bilingual pilot for undergraduates. Participants write and run their first quantum circuit and their first Monte Carlo simulation. No quantum mechanics required.</p><p lang="es">Un piloto gratuito, en línea y bilingüe para estudiantes universitarios. Cada participante programa y ejecuta su primer circuito cuántico y su primera simulación Monte Carlo. No se requiere mecánica cuántica.</p></article>
+<article><h3><span lang="en">Research mentoring</span><span lang="es">Mentoría en investigación</span></h3><p lang="en">Small groups paired with a working scientist or engineer for one semester, with help on graduate school, internships and research applications.</p><p lang="es">Grupos pequeños acompañados por un científico o ingeniero durante un semestre, con apoyo para posgrados, pasantías y solicitudes de investigación.</p></article>
+<article><h3><span lang="en">Open research projects</span><span lang="es">Proyectos abiertos de investigación</span></h3><p lang="en">Well-scoped problems with public code, so a student finishes with something to show: a repository, a poster or a talk.</p><p lang="es">Problemas bien delimitados con código público, para que cada estudiante termine con algo que mostrar: un repositorio, un póster o una charla.</p></article>
+</div></section>
+
+<style>.par{background:var(--sea);color:#fff}.par ul{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 40px}.par li p{margin:0}.con{margin-top:38px;background:#fff;color:#08303b;padding:22px 24px;border-radius:14px}.con p{margin:0;overflow-wrap:anywhere}</style>
+<section class="band par" id="partner"><div class="in">
+<h2><span lang="en">What a founding partner can bring</span><span lang="es">Qué puede aportar un aliado fundador</span></h2>
+<p lang="en">Pick one. Each is small enough to agree to in a single call.</p><p lang="es">Elige una. Cada opción se puede acordar en una sola llamada.</p>
+<ul>
+<li><h3><span lang="en">Universities</span><span lang="es">Universidades</span></h3><p lang="en">Share the call with students, name a faculty contact, or host a session.</p><p lang="es">Difundir la convocatoria, designar un contacto docente o acoger una sesión.</p></li>
+<li><h3><span lang="en">Companies and labs</span><span lang="es">Empresas y laboratorios</span></h3><p lang="en">Provide a speaker, computing time, or a sponsored prize.</p><p lang="es">Ofrecer un ponente, tiempo de cómputo o un premio patrocinado.</p></li>
+<li><h3><span lang="en">Community groups</span><span lang="es">Organizaciones comunitarias</span></h3><p lang="en">Co-host an event and help us reach families and schools.</p><p lang="es">Coorganizar un evento y ayudarnos a llegar a familias y escuelas.</p></li>
+<li><h3><span lang="en">Scientists and engineers</span><span lang="es">Científicos e ingenieros</span></h3><p lang="en">Teach one hour, or mentor one small group.</p><p lang="es">Enseñar una hora o guiar a un grupo pequeño.</p></li>
+</ul>
+<div class="con"><h3><span lang="en">Contact</span><span lang="es">Contacto</span></h3><p lang="en">Write to us in English or Spanish: <a href="mailto:quisqueyaquantum@proton.me">quisqueyaquantum@proton.me</a></p><p lang="es">Escríbenos en español o inglés: <a href="mailto:quisqueyaquantum@proton.me">quisqueyaquantum@proton.me</a></p></div>
+</div></section>
+
+<style>.who{background:var(--pale)}.who h2{margin:0}.who .n{font-size:25px;font-weight:700;margin:0 0 6px}</style>
+<section class="band who" id="founder"><div class="in why">
+<h2><span lang="en">Founder</span><span lang="es">Fundador</span></h2>
+<div><p class="n">Joseph “Jomo” Moscoso</p>
+<p lang="en">Theoretical nuclear and particle physicist working on lattice QCD and quantum simulation of gauge theories. PhD, University of North Carolina at Chapel Hill.</p>
+<p lang="es">Físico teórico nuclear y de partículas. Trabaja en QCD en el retículo y en la simulación cuántica de teorías de gauge. Doctorado por la Universidad de Carolina del Norte en Chapel Hill.</p>
+<p><a href="https://jomo101.github.io/"><span lang="en">Joseph’s website</span><span lang="es">Sitio web de Joseph</span></a></p>
+</div></div></section>
+
+<style>.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px 32px}.steps li{border-top:6px solid var(--line);padding-top:14px}.steps li:first-child{border-color:var(--red)}.steps p{margin:0}footer{border-top:2px solid var(--line);background:var(--pale);padding:26px max(5vw,16px)}footer p{margin:0 auto;max-width:1160px;font-size:15px}</style>
+<section class="band" id="launch"><div class="in">
+<h2><span lang="en">Where we are: forming the founding group</span><span lang="es">Dónde estamos: formando el grupo fundador</span></h2>
+<ol class="steps">
+<li><h3><span lang="en">Gather founders</span><span lang="es">Reunir fundadores</span></h3><p lang="en">Three to five people, a shared mission and a first set of partners.</p><p lang="es">De tres a cinco personas, una misión compartida y los primeros aliados.</p></li>
+<li><h3><span lang="en">Run the pilot</span><span lang="es">Realizar el piloto</span></h3><p lang="en">One online workshop with a small first cohort.</p><p lang="es">Un taller en línea con un primer grupo pequeño.</p></li>
+<li><h3><span lang="en">Publish results</span><span lang="es">Publicar resultados</span></h3><p lang="en">Attendance, completion, feedback and open teaching materials.</p><p lang="es">Asistencia, finalización, comentarios y materiales abiertos.</p></li>
+<li><h3><span lang="en">Open to donations</span><span lang="es">Abrir a donaciones</span></h3><p lang="en">Once a nonprofit home is in place to receive them.</p><p lang="es">Cuando exista una entidad sin fines de lucro que pueda recibirlas.</p></li>
+</ol></div></section>
+<footer><p lang="en">QLQ (Quisqueya Lab for Quantum) is a proposed independent initiative. It is not part of any university. It is not yet a registered charity and is not accepting donations. Programs will be open to all, regardless of origin. Quisqueya is a name for the island shared by the Dominican Republic and Haiti.</p><p lang="es">QLQ (Quisqueya Lab for Quantum) es una iniciativa independiente en formación. No forma parte de ninguna universidad. Aún no es una organización benéfica registrada y no acepta donaciones. Los programas estarán abiertos a todas las personas, sin importar su origen. Quisqueya es un nombre de la isla que comparten la República Dominicana y Haití.</p></footer>
+<script>{const b=document.getElementById('lang');b.addEventListener('click',()=>{const s=document.body.classList.toggle('es');document.documentElement.lang=s?'es':'en'})}</script>
+</body></html>
